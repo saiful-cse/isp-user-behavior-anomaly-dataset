@@ -93,7 +93,14 @@ Users are responsible for ensuring compliance with applicable data protection an
 
 If you use this dataset in your research, please cite the associated article:
 
-> *AI-Driven User Behavior Analysis and Anomaly Detection in ISP Networks*,  
-> Journal (ongoing...)
-
-(Full citation details will be added upon publication.)
+```bibtex
+@article{ullah2026ijaseit,
+  title={AI-Based User-Level Anomaly Detection in Internet Service Provider Using Unsupervised Learning},
+  author={Ullah, Saif and Motakabber, S. M. A. and Khalifa, Othman Omran and Uddin, Jia},
+  journal={International Journal on Advanced Science, Engineering and Information Technology (IJASEIT)},
+  volume={16},
+  number={5},
+  pages={1584--1593},
+  year={2026}
+}
+```
