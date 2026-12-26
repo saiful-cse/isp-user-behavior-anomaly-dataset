@@ -91,7 +91,8 @@ Users are responsible for ensuring compliance with applicable data protection an
 
 ## Citation
 
-If you use this dataset in your research, please cite the associated article:
+If you use this dataset in your research, please cite the associated article:  
+📄 **[Read the Published Paper on IJASEIT](https://ijaseit.insightsociety.org/index.php/ijaseit/article/view/21977)**
 
 ```bibtex
 @article{ullah2026ijaseit,
@@ -101,6 +102,7 @@ If you use this dataset in your research, please cite the associated article:
   volume={16},
   number={5},
   pages={1584--1593},
-  year={2026}
+  year={2026},
+  url={[https://ijaseit.insightsociety.org/index.php/ijaseit/article/view/21977](https://ijaseit.insightsociety.org/index.php/ijaseit/article/view/21977)}
 }
 ```
